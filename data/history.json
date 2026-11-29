@@ -1,6 +1,6 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-11-28T19:07:54.443857+09:00",
+  "last_run_at": "2026-11-29T10:32:12.213146+09:00",
   "total_posted": 153,
   "posts": [
     {
@@ -475,8 +475,10 @@
       "file_path": "content/2026-10-08_pattern_c_c10_聖域の境界線_給食室の静寂と、エピペンを握る手の震え.md",
       "timestamp": "2026-10-08T14:35:29.932406+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-11-29T10:32:12.213146+09:00",
+      "blogger_repost_ep": 33
     },
     {
       "title": "鉛筆の跡をデジタルへ：教室予約の混沌を紐解くリソース管理の魔法",
@@ -1799,6 +1801,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 33,
+  "blogger_repost_next_ep": 34,
   "wp_repost_next_ep": 31
 }
