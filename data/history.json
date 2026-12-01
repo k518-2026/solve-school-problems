@@ -1,6 +1,6 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-12-01T18:31:57.230423+09:00",
+  "last_run_at": "2026-12-01T18:32:06.304352+09:00",
   "total_posted": 153,
   "posts": [
     {
@@ -478,11 +478,13 @@
       "category": "学校法制・学校給食・アレルギー事故防止",
       "file_path": "content/2026-10-08_pattern_c_c10_聖域の境界線_給食室の静寂と、エピペンを握る手の震え.md",
       "timestamp": "2026-10-08T14:35:29.932406+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-11-29T10:32:12.213146+09:00",
-      "blogger_repost_ep": 33
+      "blogger_repost_ep": 33,
+      "wp_posted_at": "2026-12-01T18:32:06.304352+09:00",
+      "wp_repost_ep": 33
     },
     {
       "title": "鉛筆の跡をデジタルへ：教室予約の混沌を紐解くリソース管理の魔法",
@@ -1810,5 +1812,5 @@
     }
   ],
   "blogger_repost_next_ep": 36,
-  "wp_repost_next_ep": 33
+  "wp_repost_next_ep": 34
 }
