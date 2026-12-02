@@ -1,7 +1,7 @@
 {
-  "last_pattern": "B",
-  "last_run_at": "2026-12-02T10:41:43.835602+09:00",
-  "total_posted": 156,
+  "last_pattern": "C",
+  "last_run_at": "2026-12-02T10:45:39.125895+09:00",
+  "total_posted": 157,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1839,6 +1839,17 @@
       "category": "セキュリティ・ファイル共有",
       "file_path": "content/2026-12-02_pattern_b_b04_刻まれた記憶の遡行_クラウドの残像が守り抜いた文化祭の灯.md",
       "timestamp": "2026-12-02T10:41:43.835602+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "沈黙の防壁を穿つ義務――「疑い」という名の峻烈なる法理",
+      "pattern": "C",
+      "topic_id": "C05",
+      "category": "学校法制・児童虐待防止",
+      "file_path": "content/2026-12-02_pattern_c_c05_沈黙の防壁を穿つ義務_「疑い」という名の峻烈なる法理.md",
+      "timestamp": "2026-12-02T10:45:39.125895+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"
