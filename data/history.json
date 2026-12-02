@@ -1,6 +1,6 @@
 {
   "last_pattern": "A",
-  "last_run_at": "2026-12-02T10:49:29.028281+09:00",
+  "last_run_at": "2026-12-03T01:21:48.762398+09:00",
   "total_posted": 158,
   "posts": [
     {
@@ -520,8 +520,10 @@
       "file_path": "content/2026-10-09_pattern_a_a12_反響する問いの淵_表面の海を越え、深層の思考へ.md",
       "timestamp": "2026-10-09T03:28:53.419078+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-03T01:21:48.762398+09:00",
+      "blogger_repost_ep": 36
     },
     {
       "title": "情報の海を泳ぐための『問い』の羅針盤",
@@ -1866,6 +1868,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 36,
+  "blogger_repost_next_ep": 37,
   "wp_repost_next_ep": 34
 }
