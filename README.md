@@ -10,7 +10,7 @@
 
 - **執筆・挿絵生成（完全ローカルAI）**: プライマリ `rtx5060lp`（Ollama `shosetsu`）＆ セカンダリ `sff7020`（LM Studio `google/gemma-4-26b-a4b-qat`）の交互執筆 ＋ Mac mini M4 `kenomac-mini`（Draw Things `FLUX.2 [klein] 9B`）による挿絵生成
 - **外部生成AI API不使用・毎朝配信（Blogger 05:33 / WordPress 05:38）**: 外部の商用生成AI APIは一切使用せず、ローカルAI（Ollama `shosetsu` & Draw Things `FLUX.2 [klein] 9B`）で作成して GitHub Pages に蓄積し、毎朝 05:33 JST に Blogger、05:38 JST に WordPress へ1日1本ずつ利用規約・コンテンツポリシーを遵守して自動配信しています。
-- **収録作品数**: 全 **156** 話（うち挿絵付き **156** 話 / 最終更新: 2026-12-02 10:41 JST）
+- **収録作品数**: 全 **157** 話（うち挿絵付き **157** 話 / 最終更新: 2026-12-02 10:45 JST）
 
 ---
 
@@ -18,6 +18,7 @@
 
 | No. | パターン | ID | タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | カテゴリ・テーマ | 文字数 |
 |:---:|:---:|:---:|:---|:---:|:---:|:---:|:---|---:|
+| 157 | ⚖️ C: 学校法制・法務 | `C05` | **[沈黙の防壁を穿つ義務――「疑い」という名の峻烈なる法理](https://k518-2026.github.io/solve-school-problems/stories/ep157-c05.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep157-c05.html) | [📄原稿](<content/2026-12-02_pattern_c_c05_沈黙の防壁を穿つ義務_「疑い」という名の峻烈なる法理.md>) | [🎨挿絵](<content/2026-12-02_pattern_c_c05_沈黙の防壁を穿つ義務_「疑い」という名の峻烈なる法理.png>) | 学校法制・児童虐待防止 | 3,712字 |
 | 156 | 💻 B: 校務DX・ICT | `B04` | **[刻まれた記憶の遡行――クラウドの残像が守り抜いた文化祭の灯](https://k518-2026.github.io/solve-school-problems/stories/ep156-b04.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep156-b04.html) | [📄原稿](<content/2026-12-02_pattern_b_b04_刻まれた記憶の遡行_クラウドの残像が守り抜いた文化祭の灯.md>) | [🎨挿絵](<content/2026-12-02_pattern_b_b04_刻まれた記憶の遡行_クラウドの残像が守り抜いた文化祭の灯.png>) | セキュリティ・ファイル共有 | 3,844字 |
 | 155 | 📘 A: 教育学・心理学 | `A02` | **[共鳴する旋律の欠片――『個』の孤立を溶かす、足場かけの設計](https://k518-2026.github.io/solve-school-problems/stories/ep155-a02.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep155-a02.html) | [📄原稿](<content/2026-12-02_pattern_a_a02_共鳴する旋律の欠片_『個』の孤立を溶かす、足場かけの設計.md>) | [🎨挿絵](<content/2026-12-02_pattern_a_a02_共鳴する旋律の欠片_『個』の孤立を溶かす、足場かけの設計.png>) | 授業改善・協調学習 | 3,450字 |
 | 154 | ⚖️ C: 学校法制・法務 | `C03` | **[虚空の教室と法理の接点――不登校児の『学び』を裁定する校長の矜持](https://k518-2026.github.io/solve-school-problems/stories/ep154-c03.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep154-c03.html) | [📄原稿](<content/2026-12-02_pattern_c_c03_虚空の教室と法理の接点_不登校児の『学び』を裁定する校長の矜持.md>) | [🎨挿絵](<content/2026-12-02_pattern_c_c03_虚空の教室と法理の接点_不登校児の『学び』を裁定する校長の矜持.png>) | 学校法制・就学義務・不登校 | 4,086字 |
