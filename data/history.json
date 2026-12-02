@@ -1,7 +1,7 @@
 {
-  "last_pattern": "A",
-  "last_run_at": "2026-12-02T10:37:49.763689+09:00",
-  "total_posted": 155,
+  "last_pattern": "B",
+  "last_run_at": "2026-12-02T10:41:43.835602+09:00",
+  "total_posted": 156,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1828,6 +1828,17 @@
       "category": "授業改善・協調学習",
       "file_path": "content/2026-12-02_pattern_a_a02_共鳴する旋律の欠片_『個』の孤立を溶かす、足場かけの設計.md",
       "timestamp": "2026-12-02T10:37:49.763689+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "刻まれた記憶の遡行――クラウドの残像が守り抜いた文化祭の灯",
+      "pattern": "B",
+      "topic_id": "B04",
+      "category": "セキュリティ・ファイル共有",
+      "file_path": "content/2026-12-02_pattern_b_b04_刻まれた記憶の遡行_クラウドの残像が守り抜いた文化祭の灯.md",
+      "timestamp": "2026-12-02T10:41:43.835602+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"

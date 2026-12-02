@@ -1,5 +1,18 @@
 [
   {
+    "no": 156,
+    "story_id": "ep156-b04",
+    "topic_id": "B04",
+    "pattern": "B",
+    "title": "刻まれた記憶の遡行――クラウドの残像が守り抜いた文化祭の灯",
+    "category": "セキュリティ・ファイル共有",
+    "keywords": "Google Drive 版管理（バージョン履歴） / 共有権限とアクセス制御 (RBAC) / スプレッドシートの保護されたシート/範囲 / 3-2-1バックアップ原則",
+    "has_image": true,
+    "url": "stories/ep156-b04.html",
+    "image": "assets/images/ep156-b04.png",
+    "char_count": 3844
+  },
+  {
     "no": 155,
     "story_id": "ep155-a02",
     "topic_id": "A02",
