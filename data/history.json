@@ -1,7 +1,7 @@
 {
-  "last_pattern": "C",
-  "last_run_at": "2026-12-02T10:34:21.290055+09:00",
-  "total_posted": 154,
+  "last_pattern": "A",
+  "last_run_at": "2026-12-02T10:37:49.763689+09:00",
+  "total_posted": 155,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1817,6 +1817,17 @@
       "category": "学校法制・就学義務・不登校",
       "file_path": "content/2026-12-02_pattern_c_c03_虚空の教室と法理の接点_不登校児の『学び』を裁定する校長の矜持.md",
       "timestamp": "2026-12-02T10:34:21.290055+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "共鳴する旋律の欠片――『個』の孤立を溶かす、足場かけの設計",
+      "pattern": "A",
+      "topic_id": "A02",
+      "category": "授業改善・協調学習",
+      "file_path": "content/2026-12-02_pattern_a_a02_共鳴する旋律の欠片_『個』の孤立を溶かす、足場かけの設計.md",
+      "timestamp": "2026-12-02T10:37:49.763689+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"

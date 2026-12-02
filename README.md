@@ -10,7 +10,7 @@
 
 - **執筆・挿絵生成（完全ローカルAI）**: プライマリ `rtx5060lp`（Ollama `shosetsu`）＆ セカンダリ `sff7020`（LM Studio `google/gemma-4-26b-a4b-qat`）の交互執筆 ＋ Mac mini M4 `kenomac-mini`（Draw Things `FLUX.2 [klein] 9B`）による挿絵生成
 - **外部生成AI API不使用・毎朝配信（Blogger 05:33 / WordPress 05:38）**: 外部の商用生成AI APIは一切使用せず、ローカルAI（Ollama `shosetsu` & Draw Things `FLUX.2 [klein] 9B`）で作成して GitHub Pages に蓄積し、毎朝 05:33 JST に Blogger、05:38 JST に WordPress へ1日1本ずつ利用規約・コンテンツポリシーを遵守して自動配信しています。
-- **収録作品数**: 全 **154** 話（うち挿絵付き **154** 話 / 最終更新: 2026-12-02 10:34 JST）
+- **収録作品数**: 全 **155** 話（うち挿絵付き **155** 話 / 最終更新: 2026-12-02 10:37 JST）
 
 ---
 
@@ -18,6 +18,7 @@
 
 | No. | パターン | ID | タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | カテゴリ・テーマ | 文字数 |
 |:---:|:---:|:---:|:---|:---:|:---:|:---:|:---|---:|
+| 155 | 📘 A: 教育学・心理学 | `A02` | **[共鳴する旋律の欠片――『個』の孤立を溶かす、足場かけの設計](https://k518-2026.github.io/solve-school-problems/stories/ep155-a02.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep155-a02.html) | [📄原稿](<content/2026-12-02_pattern_a_a02_共鳴する旋律の欠片_『個』の孤立を溶かす、足場かけの設計.md>) | [🎨挿絵](<content/2026-12-02_pattern_a_a02_共鳴する旋律の欠片_『個』の孤立を溶かす、足場かけの設計.png>) | 授業改善・協調学習 | 3,450字 |
 | 154 | ⚖️ C: 学校法制・法務 | `C03` | **[虚空の教室と法理の接点――不登校児の『学び』を裁定する校長の矜持](https://k518-2026.github.io/solve-school-problems/stories/ep154-c03.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep154-c03.html) | [📄原稿](<content/2026-12-02_pattern_c_c03_虚空の教室と法理の接点_不登校児の『学び』を裁定する校長の矜持.md>) | [🎨挿絵](<content/2026-12-02_pattern_c_c03_虚空の教室と法理の接点_不登校児の『学び』を裁定する校長の矜持.png>) | 学校法制・就学義務・不登校 | 4,086字 |
 | 153 | 💻 B: 校務DX・ICT | `B03` | **[砂の海に沈む声を掬い上げる――Pythonが紡ぐ500通の祈りへの地図](https://k518-2026.github.io/solve-school-problems/stories/ep153-b03.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep153-b03.html) | [📄原稿](<content/2026-11-28_pattern_b_b03_砂の海に沈む声を掬い上げる_Pythonが紡ぐ500通の祈りへの地図.md>) | [🎨挿絵](<content/2026-11-28_pattern_b_b03_砂の海に沈む声を掬い上げる_Pythonが紡ぐ500通の祈りへの地図.png>) | データ処理・Python/テキスト処理 | 4,167字 |
 | 152 | 📘 A: 教育学・心理学 | `A01` | **[凍てついた静寂の解凍――「正しさ」の檻から、自ら動く意志への転換](https://k518-2026.github.io/solve-school-problems/stories/ep152-a01.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep152-a01.html) | [📄原稿](<content/2026-11-28_pattern_a_a01_凍てついた静寂の解凍_「正しさ」の檻から、自ら動く意志への転換.md>) | [🎨挿絵](<content/2026-11-28_pattern_a_a01_凍てついた静寂の解凍_「正しさ」の檻から、自ら動く意志への転換.png>) | 学級経営・内発的動機づけ | 4,534字 |

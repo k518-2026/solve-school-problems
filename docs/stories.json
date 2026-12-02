@@ -1,5 +1,18 @@
 [
   {
+    "no": 155,
+    "story_id": "ep155-a02",
+    "topic_id": "A02",
+    "pattern": "A",
+    "title": "共鳴する旋律の欠片――『個』の孤立を溶かす、足場かけの設計",
+    "category": "授業改善・協調学習",
+    "keywords": "最近接発達領域（ZPD） / 認知的足場かけ（Scaffolding） / ジグソー法と相互依存性",
+    "has_image": true,
+    "url": "stories/ep155-a02.html",
+    "image": "assets/images/ep155-a02.png",
+    "char_count": 3450
+  },
+  {
     "no": 154,
     "story_id": "ep154-c03",
     "topic_id": "C03",
