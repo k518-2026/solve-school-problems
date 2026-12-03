@@ -1,6 +1,6 @@
 {
   "last_pattern": "A",
-  "last_run_at": "2026-12-03T01:21:48.762398+09:00",
+  "last_run_at": "2026-12-04T05:41:32.598786+09:00",
   "total_posted": 158,
   "posts": [
     {
@@ -533,8 +533,10 @@
       "file_path": "content/2026-10-09_pattern_a_a12_情報の海を泳ぐための『問い』の羅針盤.md",
       "timestamp": "2026-10-09T06:19:16.007879+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-04T05:41:32.598786+09:00",
+      "blogger_repost_ep": 37
     },
     {
       "title": "デジタルが紡ぐ、信頼のバトン ― 修学旅行の嵐を越えて",
@@ -1868,6 +1870,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 37,
+  "blogger_repost_next_ep": 38,
   "wp_repost_next_ep": 34
 }
