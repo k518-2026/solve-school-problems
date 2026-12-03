@@ -1,6 +1,6 @@
 {
   "last_pattern": "A",
-  "last_run_at": "2026-12-04T05:41:32.598786+09:00",
+  "last_run_at": "2026-12-04T05:41:43.544588+09:00",
   "total_posted": 158,
   "posts": [
     {
@@ -493,11 +493,13 @@
       "category": "特別教室予約・備品貸出DX",
       "file_path": "content/2026-10-08_pattern_b_b11_鉛筆の跡をデジタルへ：教室予約の混沌を紐解くリソース管理の魔法.md",
       "timestamp": "2026-10-08T17:44:04.371134+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-11-30T11:08:46.217644+09:00",
-      "blogger_repost_ep": 34
+      "blogger_repost_ep": 34,
+      "wp_posted_at": "2026-12-04T05:41:43.544588+09:00",
+      "wp_repost_ep": 34
     },
     {
       "title": "公衆衛生の盾と教育の責務――出席停止命令の正当性を巡る法理",
@@ -1871,5 +1873,5 @@
     }
   ],
   "blogger_repost_next_ep": 38,
-  "wp_repost_next_ep": 34
+  "wp_repost_next_ep": 35
 }
