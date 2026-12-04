@@ -509,6 +509,11 @@ def run_alternating_writer_role(
             raw_md, title, _ = generator.generate_story(pat, topic, use_local_llm=True)
             safe_title = sanitize_filename(title)
             out_path = content_dir / f"{today_str}_pattern_{pat.lower()}_{tid.lower()}_{safe_title}.md"
+            from src.claude_reviewer import review_or_hold
+            reviewed = review_or_hold(raw_md, out_path.stem, "solve-school", work=topic, work_id=tid)
+            if reviewed is None:
+                continue
+            raw_md = reviewed
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(raw_md, encoding="utf-8")
 
