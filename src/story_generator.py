@@ -1325,8 +1325,8 @@ topic_id: "{topic.get('id', 'C01')}"
         progress_callback: Optional[Callable[[str], None]] = None,
     ) -> Tuple[Optional[Path], str]:
         """
-        Generates a 512x512 workplace drama illustration using Draw Things HTTP API
-        (`http://kenomac-mini:7860/sdapi/v1/txt2img`, model `flux_2_klein_base_9b_i8x.ckpt`).
+        Generates a 1024x1024 workplace drama illustration using Draw Things HTTP API
+        (`http://kenomac-mini:7860/sdapi/v1/txt2img`, model `flux_2_klein_4b_i8x.ckpt` distilled).
         Returns (saved_image_path_or_None, english_prompt_used).
         """
         dt_conn = self.check_draw_things_connection()
@@ -1347,10 +1347,10 @@ topic_id: "{topic.get('id', 'C01')}"
             )
 
         if progress_callback:
-            progress_callback(f"Draw Things ({self.draw_things_host}) で挿絵画像を生成中 (FLUX.2 [klein] 9B)...")
+            progress_callback(f"Draw Things ({self.draw_things_host}) で挿絵画像を生成中 (FLUX.2 [klein] 4B)...")
         logger.info(
-            f"[Draw Things: {self.draw_things_host}] Generating 512x512 illustration "
-            f"(model={dt_conn.get('model')}, steps=12, guidance=4.0, sampler='Euler A Trailing')..."
+            f"[Draw Things: {self.draw_things_host}] Generating 1024x1024 illustration "
+            f"(model={dt_conn.get('model')}, steps=4, guidance=1.0, sampler='DDIM Trailing')..."
         )
 
         url = f"{self.draw_things_host}/sdapi/v1/txt2img"
@@ -1368,11 +1368,13 @@ topic_id: "{topic.get('id', 'C01')}"
                 "school uniform, sailor uniform, twin tails, washed out, overexposed, whiteout, faded, pale, "
                 "low contrast, dark, gloomy, horror, 3d render, photorealistic"
             ),
-            "width": 512,
-            "height": 512,
-            "steps": 12,
-            "guidance_scale": 4.0,
-            "sampler": "Euler A Trailing",
+            "model": os.getenv("DRAW_THINGS_MODEL", "flux_2_klein_4b_i8x.ckpt"),
+            "width": 1024,
+            "height": 1024,
+            "steps": 4,
+            "guidance_scale": 1.0,
+            "sampler": "DDIM Trailing",
+            "shift": 3,
         }
         try:
             data = json.dumps(payload).encode("utf-8")
