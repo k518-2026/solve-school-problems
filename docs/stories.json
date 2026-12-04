@@ -1,5 +1,18 @@
 [
   {
+    "no": 159,
+    "story_id": "ep159-b05",
+    "topic_id": "B05",
+    "pattern": "B",
+    "title": "文字の海に漂う真実の羅針盤――正規表現が紡ぐ通知表の静かなる革新",
+    "category": "校務効率化・正規表現/マクロ",
+    "keywords": "正規表現 (RegEx) / LEN / LENB 関数 / REGEXEXTRACT / REGEXREPLACE 関数 / 条件付き書式アラート",
+    "has_image": true,
+    "url": "stories/ep159-b05.html",
+    "image": "assets/images/ep159-b05.png",
+    "char_count": 6281
+  },
+  {
     "no": 158,
     "story_id": "ep158-a03",
     "topic_id": "A03",

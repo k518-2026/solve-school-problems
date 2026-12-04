@@ -1,7 +1,7 @@
 {
-  "last_pattern": "A",
-  "last_run_at": "2026-12-04T05:41:43.544588+09:00",
-  "total_posted": 158,
+  "last_pattern": "B",
+  "last_run_at": "2026-12-04T23:46:32.594783+09:00",
+  "total_posted": 159,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1867,6 +1867,17 @@
       "category": "生徒指導・学習観の変革",
       "file_path": "content/2026-12-02_pattern_a_a03_折れた翼の再起_『無力』という名の檻を解くための認知の再構築.md",
       "timestamp": "2026-12-02T10:49:29.028281+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "文字の海に漂う真実の羅針盤――正規表現が紡ぐ通知表の静かなる革新",
+      "pattern": "B",
+      "topic_id": "B05",
+      "category": "校務効率化・正規表現/マクロ",
+      "file_path": "content/2026-12-04_pattern_b_b05_文字の海に漂う真実の羅針盤_正規表現が紡ぐ通知表の静かなる革新.md",
+      "timestamp": "2026-12-04T23:46:32.594783+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"

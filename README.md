@@ -10,7 +10,7 @@
 
 - **執筆・挿絵生成（完全ローカルAI）**: プライマリ `rtx5060lp`（Ollama `shosetsu`）＆ セカンダリ `sff7020`（LM Studio `google/gemma-4-26b-a4b-qat`）の交互執筆 ＋ Mac mini M4 `kenomac-mini`（Draw Things `FLUX.2 [klein] 9B`）による挿絵生成
 - **外部生成AI API不使用・毎朝配信（Blogger 05:33 / WordPress 05:38）**: 外部の商用生成AI APIは一切使用せず、ローカルAI（Ollama `shosetsu` & Draw Things `FLUX.2 [klein] 9B`）で作成して GitHub Pages に蓄積し、毎朝 05:33 JST に Blogger、05:38 JST に WordPress へ1日1本ずつ利用規約・コンテンツポリシーを遵守して自動配信しています。
-- **収録作品数**: 全 **158** 話（うち挿絵付き **158** 話 / 最終更新: 2026-12-04 05:41 JST）
+- **収録作品数**: 全 **159** 話（うち挿絵付き **159** 話 / 最終更新: 2026-12-04 23:46 JST）
 
 ---
 
@@ -18,6 +18,7 @@
 
 | No. | パターン | ID | タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | カテゴリ・テーマ | 文字数 |
 |:---:|:---:|:---:|:---|:---:|:---:|:---:|:---|---:|
+| 159 | 💻 B: 校務DX・ICT | `B05` | **[文字の海に漂う真実の羅針盤――正規表現が紡ぐ通知表の静かなる革新](https://k518-2026.github.io/solve-school-problems/stories/ep159-b05.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep159-b05.html) | [📄原稿](<content/2026-12-04_pattern_b_b05_文字の海に漂う真実の羅針盤_正規表現が紡ぐ通知表の静かなる革新.md>) | [🎨挿絵](<content/2026-12-04_pattern_b_b05_文字の海に漂う真実の羅針盤_正規表現が紡ぐ通知表の静かなる革新.png>) | 校務効率化・正規表現/マクロ | 6,281字 |
 | 158 | 📘 A: 教育学・心理学 | `A03` | **[折れた翼の再起――『無力』という名の檻を解くための認知の再構築](https://k518-2026.github.io/solve-school-problems/stories/ep158-a03.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep158-a03.html) | [📄原稿](<content/2026-12-02_pattern_a_a03_折れた翼の再起_『無力』という名の檻を解くための認知の再構築.md>) | [🎨挿絵](<content/2026-12-02_pattern_a_a03_折れた翼の再起_『無力』という名の檻を解くための認知の再構築.png>) | 生徒指導・学習観の変革 | 3,979字 |
 | 157 | ⚖️ C: 学校法制・法務 | `C05` | **[沈黙の防壁を穿つ義務――「疑い」という名の峻烈なる法理](https://k518-2026.github.io/solve-school-problems/stories/ep157-c05.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep157-c05.html) | [📄原稿](<content/2026-12-02_pattern_c_c05_沈黙の防壁を穿つ義務_「疑い」という名の峻烈なる法理.md>) | [🎨挿絵](<content/2026-12-02_pattern_c_c05_沈黙の防壁を穿つ義務_「疑い」という名の峻烈なる法理.png>) | 学校法制・児童虐待防止 | 3,712字 |
 | 156 | 💻 B: 校務DX・ICT | `B04` | **[刻まれた記憶の遡行――クラウドの残像が守り抜いた文化祭の灯](https://k518-2026.github.io/solve-school-problems/stories/ep156-b04.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep156-b04.html) | [📄原稿](<content/2026-12-02_pattern_b_b04_刻まれた記憶の遡行_クラウドの残像が守り抜いた文化祭の灯.md>) | [🎨挿絵](<content/2026-12-02_pattern_b_b04_刻まれた記憶の遡行_クラウドの残像が守り抜いた文化祭の灯.png>) | セキュリティ・ファイル共有 | 3,844字 |
