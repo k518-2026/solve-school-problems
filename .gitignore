@@ -40,3 +40,6 @@ logs/
 .worker.lock
 worker_startup.log
 
+
+# Claude 校閲に通らなかった原稿（公開しない）
+pending_review/

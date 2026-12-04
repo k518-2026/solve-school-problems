@@ -144,6 +144,11 @@ def replenish_stock_if_needed(
         logger.info(f"Mac mini M4 Ollama ({generator.ollama_host}) is not reachable on LAN; skipping auto-replenish.")
         return []
 
+    from src.claude_reviewer import has_api_key, review_enabled, review_or_hold
+    if review_enabled() and not has_api_key():
+        logger.error("ANTHROPIC_API_KEY が無いので Claude 校閲ができない。原稿の補充をしない。")
+        return []
+
     generated_assets: List[Path] = []
     content_dir = Path("content")
     dt_conn = generator.check_draw_things_connection()
@@ -239,6 +244,10 @@ def replenish_stock_if_needed(
             today_str = datetime.now(JST).strftime("%Y-%m-%d")
             safe_title = sanitize_filename(title)
             out_path = content_dir / f"{today_str}_pattern_{next_pat.lower()}_{tid.lower()}_{safe_title}.md"
+            reviewed = review_or_hold(raw_md, out_path.stem, "solve-school", work=chosen_topic, work_id=tid)
+            if reviewed is None:
+                continue
+            raw_md = reviewed
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(raw_md, encoding="utf-8")
             generated_assets.append(out_path)
@@ -496,6 +505,8 @@ def main():
             pass
 
         from src.site_builder import build_github_pages
+        from src.claude_reviewer import require_api_key, review_or_hold
+        require_api_key()
         generated_files: List[Path] = []
         sim_pattern = history_mgr.history_data.get("last_pattern")
         used_topic_ids = set()
@@ -528,6 +539,10 @@ def main():
             today_str = datetime.now(JST).strftime("%Y-%m-%d")
             safe_title = sanitize_filename(title)
             out_path = Path("content") / f"{today_str}_pattern_{next_pat.lower()}_{tid.lower()}_{safe_title}.md"
+            reviewed = review_or_hold(raw_md, out_path.stem, "solve-school", work=chosen_topic, work_id=tid)
+            if reviewed is None:
+                continue
+            raw_md = reviewed
             out_path.parent.mkdir(parents=True, exist_ok=True)
             out_path.write_text(raw_md, encoding="utf-8")
             generated_files.append(out_path)
@@ -653,6 +668,12 @@ def main():
             today_str = datetime.now(JST).strftime("%Y-%m-%d")
             safe_title = sanitize_filename(title)
             filename = f"{today_str}_pattern_{selected_pattern.lower()}_{topic_id.lower()}_{safe_title}.md"
+            from src.claude_reviewer import review_or_hold
+            reviewed = review_or_hold(raw_markdown, Path(filename).stem, "solve-school", work=topic, work_id=topic_id)
+            if reviewed is None:
+                logger.error("Claude 校閲に通らなかったので投稿しない。")
+                return 1
+            raw_markdown = reviewed
             content_dir = Path("content")
             content_dir.mkdir(parents=True, exist_ok=True)
             file_path = content_dir / filename
