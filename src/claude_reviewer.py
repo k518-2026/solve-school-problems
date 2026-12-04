@@ -432,21 +432,39 @@ def review_or_hold(markdown: str, stem: str, profile: str, work: Optional[dict] 
     """
     生成の流れから呼ぶ。校閲に通れば校閲後の Markdown を返し、記録を data/reviews/<stem>.json に書く。
     通らなければ原稿を pending_review/<stem>.md に置いて None を返す（呼び出し側は公開に回さない）。
-    校閲が無効（CLAUDE_REVIEW が未設定）のときは、何もせずに原稿をそのまま返す。
+    その前に必ず draft_quality で崩れ（中国語の字・英字の切れ端・繰り返し・題名が空・途中で切れた）を
+    検査し、直せるものはローカル LLM で直す（費用なし）。直せなければ保留にする。
+    Claude 校閲が無効（CLAUDE_REVIEW が未設定）のときは、崩れの検査と修正だけをして返す。
     """
+    from src.draft_quality import repair
+
+    def _hold(reason: str, report: dict, text: str) -> None:
+        pending = REPO_ROOT / "pending_review" / f"{stem}.md"
+        pending.parent.mkdir(parents=True, exist_ok=True)
+        pending.write_text(text, encoding="utf-8")
+        pending.with_suffix(".review.json").write_text(
+            json.dumps({"error": reason, **report}, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        logger.error(f"公開に回さない: {reason} -> {pending}")
+
+    markdown, q = repair(markdown, profile)
+    if q.issues or q.fixed:
+        logger.info(f"崩れの検査: 見つかった {len(q.issues)} / 直した {len(q.fixed)} / 残った {len(q.remaining)} / 直せない {len(q.fatal)}")
+    if not q.ok:
+        _hold("崩れが残った: " + " / ".join(q.fatal + q.remaining), {"quality": q.to_dict()}, markdown)
+        return None
+    if q.fixed:
+        qpath = REPO_ROOT / "data" / "reviews" / f"{stem}.quality.json"
+        qpath.parent.mkdir(parents=True, exist_ok=True)
+        qpath.write_text(json.dumps({"work_id": work_id, **q.to_dict()}, ensure_ascii=False, indent=2), encoding="utf-8")
+
     if not review_enabled():
         return markdown
     logger.info(f"Claude で校閲中: {stem}")
     try:
         result = review_story(markdown, work, profile)
     except ReviewFailed as e:
-        pending = REPO_ROOT / "pending_review" / f"{stem}.md"
-        pending.parent.mkdir(parents=True, exist_ok=True)
-        pending.write_text(markdown, encoding="utf-8")
-        pending.with_suffix(".review.json").write_text(
-            json.dumps({"error": str(e), **e.report}, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        logger.error(f"校閲に通らなかったので公開に回さない: {e} -> {pending}")
+        _hold(f"Claude 校閲に通らなかった: {e}", e.report, markdown)
         return None
     report_path = REPO_ROOT / "data" / "reviews" / f"{stem}.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)
