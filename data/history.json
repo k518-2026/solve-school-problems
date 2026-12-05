@@ -1,6 +1,6 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-12-05T11:37:17.181922+09:00",
+  "last_run_at": "2026-12-05T11:37:40.206019+09:00",
   "total_posted": 159,
   "posts": [
     {
@@ -508,11 +508,13 @@
       "category": "学校法制・感染症と出席停止・臨時休業",
       "file_path": "content/2026-10-09_pattern_c_c11_公衆衛生の盾と教育の責務_出席停止命令の正当性を巡る法理.md",
       "timestamp": "2026-10-09T01:04:44.526435+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-01T18:31:57.230423+09:00",
-      "blogger_repost_ep": 35
+      "blogger_repost_ep": 35,
+      "wp_posted_at": "2026-12-05T11:37:40.206019+09:00",
+      "wp_repost_ep": 35
     },
     {
       "title": "反響する問いの淵 ― 表面の海を越え、深層の思考へ ―",
@@ -1886,5 +1888,5 @@
     }
   ],
   "blogger_repost_next_ep": 39,
-  "wp_repost_next_ep": 35
+  "wp_repost_next_ep": 36
 }
