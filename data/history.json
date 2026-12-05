@@ -1,7 +1,7 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-12-05T11:37:40.206019+09:00",
-  "total_posted": 159,
+  "last_run_at": "2026-12-06T00:26:59.609981+09:00",
+  "total_posted": 162,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1882,6 +1882,39 @@
       "category": "校務効率化・正規表現/マクロ",
       "file_path": "content/2026-12-04_pattern_b_b05_文字の海に漂う真実の羅針盤_正規表現が紡ぐ通知表の静かなる革新.md",
       "timestamp": "2026-12-04T23:46:32.594783+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "灼熱の誓約と法の天秤――安全配慮義務の予見可能性を問う決断",
+      "pattern": "C",
+      "topic_id": "C06",
+      "category": "学校法制・学校安全・国家賠償",
+      "file_path": "content/2026-12-06_pattern_c_c06_灼熱の誓約と法の天秤_安全配慮義務の予見可能性を問う決断.md",
+      "timestamp": "2026-12-06T00:15:18.982399+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "情報の波紋と静かなる澱み――認知の容量を研ぎ澄ます「引き算」の設計",
+      "pattern": "A",
+      "topic_id": "A04",
+      "category": "授業設計・認知心理学",
+      "file_path": "content/2026-12-06_pattern_a_a04_情報の波紋と静かなる澱み_認知の容量を研ぎ澄ます「引き算」の設計.md",
+      "timestamp": "2026-12-06T00:20:55.768837+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "震える指先の羅針盤――クラウドの鼓動が紡ぐ「瞬間の共有",
+      "pattern": "B",
+      "topic_id": "B06",
+      "category": "イベント運営・クラウド連携",
+      "file_path": "content/2026-12-06_pattern_b_b06_震える指先の羅針盤_クラウドの鼓動が紡ぐ「瞬間の共有.md",
+      "timestamp": "2026-12-06T00:26:59.609981+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"
