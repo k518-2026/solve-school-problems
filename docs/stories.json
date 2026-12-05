@@ -1,5 +1,44 @@
 [
   {
+    "no": 162,
+    "story_id": "ep162-b06",
+    "topic_id": "B06",
+    "pattern": "B",
+    "title": "震える指先の羅針盤――クラウドの鼓動が紡ぐ「瞬間の共有",
+    "category": "イベント運営・クラウド連携",
+    "keywords": "Google カレンダー 共有カレンダー / リアルタイム更新ホワイトボード / クラウド通知自動化 / QRコードによる保護者・職員向けライブタイムテーブル",
+    "has_image": true,
+    "url": "stories/ep162-b06.html",
+    "image": "assets/images/ep162-b06.png",
+    "char_count": 6398
+  },
+  {
+    "no": 161,
+    "story_id": "ep161-a04",
+    "topic_id": "A04",
+    "pattern": "A",
+    "title": "情報の波紋と静かなる澱み――認知の容量を研ぎ澄ます「引き算」の設計",
+    "category": "授業設計・認知心理学",
+    "keywords": "内在性・外因性・関連性負荷 / ワーキングメモリの制約 / 冗長性の排除と分割効果",
+    "has_image": true,
+    "url": "stories/ep161-a04.html",
+    "image": "assets/images/ep161-a04.png",
+    "char_count": 6304
+  },
+  {
+    "no": 160,
+    "story_id": "ep160-c06",
+    "topic_id": "C06",
+    "pattern": "C",
+    "title": "灼熱の誓約と法の天秤――安全配慮義務の予見可能性を問う決断",
+    "category": "学校法制・学校安全・国家賠償",
+    "keywords": "学校保健安全法第27条・第29条 / 国家賠償法第1条 / 安全配慮義務（民法第415条類推適用・判例法理） / 環境省熱中症予防指針（WBGT）",
+    "has_image": true,
+    "url": "stories/ep160-c06.html",
+    "image": "assets/images/ep160-c06.png",
+    "char_count": 6085
+  },
+  {
     "no": 159,
     "story_id": "ep159-b05",
     "topic_id": "B05",
