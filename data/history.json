@@ -1,6 +1,6 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-12-04T23:46:32.594783+09:00",
+  "last_run_at": "2026-12-05T11:37:17.181922+09:00",
   "total_posted": 159,
   "posts": [
     {
@@ -548,8 +548,10 @@
       "file_path": "content/2026-10-09_pattern_b_b12_デジタルが紡ぐ、信頼のバトン_修学旅行の嵐を越えて.md",
       "timestamp": "2026-10-09T06:19:16.010886+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-05T11:37:17.181922+09:00",
+      "blogger_repost_ep": 38
     },
     {
       "title": "レンズが映し出した境界線 ― 肖像権と安全の狭間で",
@@ -1883,6 +1885,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 38,
+  "blogger_repost_next_ep": 39,
   "wp_repost_next_ep": 35
 }
