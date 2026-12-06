@@ -13,6 +13,9 @@ from pathlib import Path
 from typing import Dict, Any, Tuple, List, Optional, Callable
 
 logger = logging.getLogger(__name__)
+
+# 2026-12-06 利用者指示: 挿絵・4コマに文字を入れない（src/wordless.py）
+from src.wordless import wordless_prompt
 JST = timezone(timedelta(hours=9))
 
 SYSTEM_PROMPT_A = """あなたは学校教育・学級経営に精通した実力派教育作家であり、教育学・教育心理学・教育哲学の学術研究者です。
@@ -1355,7 +1358,7 @@ topic_id: "{topic.get('id', 'C01')}"
 
         url = f"{self.draw_things_host}/sdapi/v1/txt2img"
         payload = {
-            "prompt": en_prompt,
+            "prompt": wordless_prompt(en_prompt),
             "negative_prompt": (
                 "text, letters, kanji, japanese text, chinese characters, words, writing, handwriting, typography, "
                 "sign, signage, wall poster, notice board, qr code, label, logo, brand, numbers, caption, subtitle, watermark, signature, "
