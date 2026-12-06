@@ -1,7 +1,7 @@
 {
-  "last_pattern": "B",
-  "last_run_at": "2026-12-06T10:52:25.053811+09:00",
-  "total_posted": 162,
+  "last_pattern": "C",
+  "last_run_at": "2026-12-06T19:37:43.831580+09:00",
+  "total_posted": 163,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1919,6 +1919,17 @@
       "category": "イベント運営・クラウド連携",
       "file_path": "content/2026-12-06_pattern_b_b06_震える指先の羅針盤_クラウドの鼓動が紡ぐ「瞬間の共有.md",
       "timestamp": "2026-12-06T00:26:59.609981+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "情報の奔流と法の静謐――デジタル教材の境界に立つ校長の矜持",
+      "pattern": "C",
+      "topic_id": "C07",
+      "category": "学校法制・著作権法・教材利用",
+      "file_path": "content/2026-12-06_pattern_c_c07_情報の奔流と法の静謐_デジタル教材の境界に立つ校長の矜持.md",
+      "timestamp": "2026-12-06T19:37:43.831580+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"
