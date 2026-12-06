@@ -1,6 +1,6 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-12-06T00:26:59.609981+09:00",
+  "last_run_at": "2026-12-06T10:51:52.315120+09:00",
   "total_posted": 162,
   "posts": [
     {
@@ -563,8 +563,10 @@
       "file_path": "content/2026-10-09_pattern_c_c12_レンズが映し出した境界線_肖像権と安全の狭間で.md",
       "timestamp": "2026-10-09T06:27:57.579992+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-06T10:51:52.315120+09:00",
+      "blogger_repost_ep": 39
     },
     {
       "title": "「間違い」という名の、学びの種を蒔くために",
@@ -1920,6 +1922,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 39,
+  "blogger_repost_next_ep": 40,
   "wp_repost_next_ep": 36
 }
