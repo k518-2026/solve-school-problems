@@ -1,6 +1,6 @@
 {
   "last_pattern": "B",
-  "last_run_at": "2026-12-06T10:51:52.315120+09:00",
+  "last_run_at": "2026-12-06T10:52:25.053811+09:00",
   "total_posted": 162,
   "posts": [
     {
@@ -523,11 +523,13 @@
       "category": "探究学習・教育哲学",
       "file_path": "content/2026-10-09_pattern_a_a12_反響する問いの淵_表面の海を越え、深層の思考へ.md",
       "timestamp": "2026-10-09T03:28:53.419078+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-03T01:21:48.762398+09:00",
-      "blogger_repost_ep": 36
+      "blogger_repost_ep": 36,
+      "wp_posted_at": "2026-12-06T10:52:25.053811+09:00",
+      "wp_repost_ep": 36
     },
     {
       "title": "情報の海を泳ぐための『問い』の羅針盤",
@@ -1923,5 +1925,5 @@
     }
   ],
   "blogger_repost_next_ep": 40,
-  "wp_repost_next_ep": 36
+  "wp_repost_next_ep": 37
 }
