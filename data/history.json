@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-07T11:01:20.498666+09:00",
+  "last_run_at": "2026-12-07T11:01:35.047439+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -538,11 +538,13 @@
       "category": "探究学習・教育哲学",
       "file_path": "content/2026-10-09_pattern_a_a12_情報の海を泳ぐための『問い』の羅針盤.md",
       "timestamp": "2026-10-09T06:19:16.007879+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-04T05:41:32.598786+09:00",
-      "blogger_repost_ep": 37
+      "blogger_repost_ep": 37,
+      "wp_posted_at": "2026-12-07T11:01:35.047439+09:00",
+      "wp_repost_ep": 37
     },
     {
       "title": "デジタルが紡ぐ、信頼のバトン ― 修学旅行の嵐を越えて",
@@ -1938,5 +1940,5 @@
     }
   ],
   "blogger_repost_next_ep": 41,
-  "wp_repost_next_ep": 37
+  "wp_repost_next_ep": 38
 }
