@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-06T19:37:43.831580+09:00",
+  "last_run_at": "2026-12-07T11:01:20.498666+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -578,8 +578,10 @@
       "file_path": "content/2026-10-09_pattern_a_a13_「間違い」という名の、学びの種を蒔くために.md",
       "timestamp": "2026-10-09T08:21:32.720623+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-07T11:01:20.498666+09:00",
+      "blogger_repost_ep": 40
     },
     {
       "title": "時を繋ぐデータ、未来を拓く指先 ― 進路指導の現場で起きた、リレーショナル・エール",
@@ -1935,6 +1937,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 40,
+  "blogger_repost_next_ep": 41,
   "wp_repost_next_ep": 37
 }
