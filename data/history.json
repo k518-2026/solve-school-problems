@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-09T13:59:23.921949+09:00",
+  "last_run_at": "2026-12-09T13:59:42.691489+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -568,11 +568,13 @@
       "category": "学校法制・個人情報保護・肖像権",
       "file_path": "content/2026-10-09_pattern_c_c12_レンズが映し出した境界線_肖像権と安全の狭間で.md",
       "timestamp": "2026-10-09T06:27:57.579992+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-06T10:51:52.315120+09:00",
-      "blogger_repost_ep": 39
+      "blogger_repost_ep": 39,
+      "wp_posted_at": "2026-12-09T13:59:42.691489+09:00",
+      "wp_repost_ep": 39
     },
     {
       "title": "「間違い」という名の、学びの種を蒔くために",
@@ -1946,5 +1948,5 @@
     }
   ],
   "blogger_repost_next_ep": 43,
-  "wp_repost_next_ep": 39
+  "wp_repost_next_ep": 40
 }
