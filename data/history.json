@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-08T15:52:42.680301+09:00",
+  "last_run_at": "2026-12-09T13:59:23.921949+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -608,8 +608,10 @@
       "file_path": "content/2026-10-09_pattern_a_a14_「正解」という名の仮面を脱ぐとき_葛藤の海を渡る道徳教育.md",
       "timestamp": "2026-10-09T19:35:31.930649+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-09T13:59:23.921949+09:00",
+      "blogger_repost_ep": 42
     },
     {
       "title": "憲法の静かなる規律――義務教育の無償原則と教育の質をめぐる相克",
@@ -1943,6 +1945,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 42,
+  "blogger_repost_next_ep": 43,
   "wp_repost_next_ep": 39
 }
