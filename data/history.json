@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-10T17:59:13.332394+09:00",
+  "last_run_at": "2026-12-10T17:59:18.776973+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -625,8 +625,10 @@
       "file_path": "content/2026-10-09_pattern_c_c13_憲法の静かなる規律_義務教育の無償原則と教育の質をめぐる相克.md",
       "timestamp": "2026-10-09T19:38:41.894475+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-10T17:59:18.776973+09:00",
+      "blogger_repost_ep": 43
     },
     {
       "title": "境界を越える守護者たち：一通のメールに込められた知恵と技術の防波堤",
@@ -1949,6 +1951,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 43,
+  "blogger_repost_next_ep": 44,
   "wp_repost_next_ep": 41
 }
