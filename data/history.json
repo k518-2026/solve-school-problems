@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-09T13:59:42.691489+09:00",
+  "last_run_at": "2026-12-10T17:59:13.332394+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -583,11 +583,13 @@
       "category": "学級経営・心理的安全性",
       "file_path": "content/2026-10-09_pattern_a_a13_「間違い」という名の、学びの種を蒔くために.md",
       "timestamp": "2026-10-09T08:21:32.720623+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-07T11:01:20.498666+09:00",
-      "blogger_repost_ep": 40
+      "blogger_repost_ep": 40,
+      "wp_posted_at": "2026-12-10T17:59:13.332394+09:00",
+      "wp_repost_ep": 40
     },
     {
       "title": "時を繋ぐデータ、未来を拓く指先 ― 進路指導の現場で起きた、リレーショナル・エール",
@@ -1948,5 +1950,5 @@
     }
   ],
   "blogger_repost_next_ep": 43,
-  "wp_repost_next_ep": 40
+  "wp_repost_next_ep": 41
 }
