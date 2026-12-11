@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-11T19:34:34.055729+09:00",
+  "last_run_at": "2026-12-11T19:34:41.883751+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -598,11 +598,13 @@
       "category": "進路指導・調査書データ統合",
       "file_path": "content/2026-10-09_pattern_b_b13_時を繋ぐデータ、未来を拓く指先_進路指導の現場で起きた、リレーショナル・エール.md",
       "timestamp": "2026-10-09T09:00:06.427211+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-08T15:52:34.719848+09:00",
-      "blogger_repost_ep": 41
+      "blogger_repost_ep": 41,
+      "wp_posted_at": "2026-12-11T19:34:41.883751+09:00",
+      "wp_repost_ep": 41
     },
     {
       "title": "「正解」という名の仮面を脱ぐとき――葛藤の海を渡る道徳教育",
@@ -1954,5 +1956,5 @@
     }
   ],
   "blogger_repost_next_ep": 45,
-  "wp_repost_next_ep": 41
+  "wp_repost_next_ep": 42
 }
