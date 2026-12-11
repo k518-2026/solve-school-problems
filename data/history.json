@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-10T17:59:18.776973+09:00",
+  "last_run_at": "2026-12-11T19:34:34.055729+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -638,8 +638,10 @@
       "file_path": "content/2026-10-10_pattern_b_b12_境界を越える守護者たち：一通のメールに込められた知恵と技術の防波堤.md",
       "timestamp": "2026-10-10T00:15:51.135251+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-11T19:34:34.055729+09:00",
+      "blogger_repost_ep": 44
     },
     {
       "title": "静かなる教室の肖像――見えざる境界線を守るための決断",
@@ -1951,6 +1953,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 44,
+  "blogger_repost_next_ep": 45,
   "wp_repost_next_ep": 41
 }
