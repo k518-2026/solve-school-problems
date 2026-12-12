@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-12T19:42:32.125236+09:00",
+  "last_run_at": "2026-12-12T19:42:57.445174+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -655,8 +655,10 @@
       "file_path": "content/2026-10-10_pattern_c_c12_静かなる教室の肖像_見えざる境界線を守るための決断.md",
       "timestamp": "2026-10-10T01:40:24.277996+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-12T19:42:57.445174+09:00",
+      "blogger_repost_ep": 45
     },
     {
       "title": "廊下の空白、法的責任の境界線",
@@ -1957,6 +1959,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 45,
+  "blogger_repost_next_ep": 46,
   "wp_repost_next_ep": 43
 }
