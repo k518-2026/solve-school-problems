@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-13T17:50:53.437949+09:00",
+  "last_run_at": "2026-12-13T17:51:34.347058+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -628,11 +628,13 @@
       "category": "学校法制・日本国憲法・無償原則と私費負担",
       "file_path": "content/2026-10-09_pattern_c_c13_憲法の静かなる規律_義務教育の無償原則と教育の質をめぐる相克.md",
       "timestamp": "2026-10-09T19:38:41.894475+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-10T17:59:18.776973+09:00",
-      "blogger_repost_ep": 43
+      "blogger_repost_ep": 43,
+      "wp_posted_at": "2026-12-13T17:51:34.347058+09:00",
+      "wp_repost_ep": 43
     },
     {
       "title": "境界を越える守護者たち：一通のメールに込められた知恵と技術の防波堤",
@@ -1962,5 +1964,5 @@
     }
   ],
   "blogger_repost_next_ep": 47,
-  "wp_repost_next_ep": 43
+  "wp_repost_next_ep": 44
 }
