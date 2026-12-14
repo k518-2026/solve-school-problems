@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-14T18:06:28.770892+09:00",
+  "last_run_at": "2026-12-14T18:06:37.256571+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -685,8 +685,10 @@
       "file_path": "content/2026-10-10_pattern_b_b14_赤ペンとデジタルの地図_放課後の残業を、明日への対話に変える魔法.md",
       "timestamp": "2026-10-10T09:00:01.794629+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-14T18:06:37.256571+09:00",
+      "blogger_repost_ep": 47
     },
     {
       "title": "グラデーションの旋律 ― 違いを「障害」から「多様性」へ書き換える",
@@ -1965,6 +1967,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 47,
+  "blogger_repost_next_ep": 48,
   "wp_repost_next_ep": 45
 }
