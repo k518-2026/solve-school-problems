@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-16T00:04:28.403366+09:00",
+  "last_run_at": "2026-12-16T18:18:51.425206+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -700,8 +700,10 @@
       "file_path": "content/2026-10-10_pattern_a_a15_グラデーションの旋律_違いを「障害」から「多様性」へ書き換える.md",
       "timestamp": "2026-10-10T22:51:08.080737+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-16T18:18:51.425206+09:00",
+      "blogger_repost_ep": 48
     },
     {
       "title": "紙の重圧を解き放つクラウドの魔法：教頭の溜息と若手のコードが織りなす校務DX",
@@ -1969,6 +1971,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 48,
+  "blogger_repost_next_ep": 49,
   "wp_repost_next_ep": 46
 }
