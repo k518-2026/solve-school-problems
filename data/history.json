@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-18T08:47:59.324982+09:00",
+  "last_run_at": "2026-12-18T08:48:11.227115+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -730,8 +730,10 @@
       "file_path": "content/2026-10-10_pattern_a_a16_静寂の境界線_沸騰する感情を飼いならすための処方箋.md",
       "timestamp": "2026-10-10T23:14:00.566046+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-18T08:48:11.227115+09:00",
+      "blogger_repost_ep": 50
     },
     {
       "title": "時数という名の規範：教育課程の正当性を巡る決断",
@@ -1977,6 +1979,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 50,
+  "blogger_repost_next_ep": 51,
   "wp_repost_next_ep": 48
 }
