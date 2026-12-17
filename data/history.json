@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-17T10:33:43.939784+09:00",
+  "last_run_at": "2026-12-17T10:33:55.942463+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -673,11 +673,13 @@
       "category": "学校法制・学校事故・生徒間トラブルと民法責任",
       "file_path": "content/2026-10-10_pattern_c_c14_廊下の空白、法的責任の境界線.md",
       "timestamp": "2026-10-10T06:59:29.238101+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-13T17:50:53.437949+09:00",
-      "blogger_repost_ep": 46
+      "blogger_repost_ep": 46,
+      "wp_posted_at": "2026-12-17T10:33:55.942463+09:00",
+      "wp_repost_ep": 46
     },
     {
       "title": "赤ペンとデジタルの地図 ― 放課後の残業を、明日への対話に変える魔法",
@@ -1974,5 +1976,5 @@
     }
   ],
   "blogger_repost_next_ep": 50,
-  "wp_repost_next_ep": 46
+  "wp_repost_next_ep": 47
 }
