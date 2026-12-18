@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-19T08:50:41.758248+09:00",
+  "last_run_at": "2026-12-19T08:51:14.500262+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -745,8 +745,10 @@
       "file_path": "content/2026-10-10_pattern_c_c15_時数という名の規範：教育課程の正当性を巡る決断.md",
       "timestamp": "2026-10-10T23:14:53.688064+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-19T08:51:14.500262+09:00",
+      "blogger_repost_ep": 51
     },
     {
       "title": "見えない壁を切り裂く、一筋の診断：GIGAスクールにおける『繋がらない』の正体",
@@ -1981,6 +1983,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 51,
+  "blogger_repost_next_ep": 52,
   "wp_repost_next_ep": 49
 }
