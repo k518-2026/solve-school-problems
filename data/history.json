@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-20T08:22:54.872802+09:00",
+  "last_run_at": "2026-12-21T08:47:33.844485+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -718,11 +718,13 @@
       "category": "職員会議・ペーパーレス議事録",
       "file_path": "content/2026-10-10_pattern_b_b15_紙の重圧を解き放つクラウドの魔法：教頭の溜息と若手のコードが織りなす校務DX.md",
       "timestamp": "2026-10-10T23:13:56.930511+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-17T10:33:43.939784+09:00",
-      "blogger_repost_ep": 49
+      "blogger_repost_ep": 49,
+      "wp_posted_at": "2026-12-21T08:47:33.844485+09:00",
+      "wp_repost_ep": 49
     },
     {
       "title": "静寂の境界線――沸騰する感情を飼いならすための処方箋",
@@ -1986,5 +1988,5 @@
     }
   ],
   "blogger_repost_next_ep": 53,
-  "wp_repost_next_ep": 49
+  "wp_repost_next_ep": 50
 }
