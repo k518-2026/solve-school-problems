@@ -1,7 +1,7 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-24T09:42:29.977502+09:00",
-  "total_posted": 163,
+  "last_run_at": "2026-12-24T21:23:28.441479+09:00",
+  "total_posted": 166,
   "posts": [
     {
       "title": "教室の沈黙と自己決定――新米教員が学ぶ内発的動機づけの理論",
@@ -1990,6 +1990,39 @@
       "category": "学校法制・著作権法・教材利用",
       "file_path": "content/2026-12-06_pattern_c_c07_情報の奔流と法の静謐_デジタル教材の境界に立つ校長の矜持.md",
       "timestamp": "2026-12-06T19:37:43.831580+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "行動の輪郭を解き明かす光――衝動性の裏側に潜む「機能」への翻訳",
+      "pattern": "A",
+      "topic_id": "A05",
+      "category": "特別支援・インクルーシブ教育",
+      "file_path": "content/2026-12-24_pattern_a_a05_行動の輪郭を解き明かす光_衝動性の裏側に潜む「機能」への翻訳.md",
+      "timestamp": "2026-12-24T21:10:24.619403+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "嵐の電話線とデジタルな盾――部活動の混乱を鎮めるワンクリックの魔法",
+      "pattern": "B",
+      "topic_id": "B07",
+      "category": "部活動・コミュニケーション自動化",
+      "file_path": "content/2026-12-24_pattern_b_b07_嵐の電話線とデジタルな盾_部活動の混乱を鎮めるワンクリックの魔法.md",
+      "timestamp": "2026-12-24T21:16:36.447200+09:00",
+      "sent_to_wp": false,
+      "sent_to_blogger": false,
+      "status": "github_pages"
+    },
+    {
+      "title": "均等なる学びの地平――実質的平等と合理的配慮の法理",
+      "pattern": "C",
+      "topic_id": "C08",
+      "category": "学校法制・合理的配慮・障害者差別解消法",
+      "file_path": "content/2026-12-24_pattern_c_c08_均等なる学びの地平_実質的平等と合理的配慮の法理.md",
+      "timestamp": "2026-12-24T21:23:28.441479+09:00",
       "sent_to_wp": false,
       "sent_to_blogger": false,
       "status": "github_pages"

@@ -1,5 +1,44 @@
 [
   {
+    "no": 166,
+    "story_id": "ep166-c08",
+    "topic_id": "C08",
+    "pattern": "C",
+    "title": "均等なる学びの地平――実質的平等と合理的配慮の法理",
+    "category": "学校法制・合理的配慮・障害者差別解消法",
+    "keywords": "障害を理由とする差別の解消の推進に関する法律第7条・第8条 / 教育基本法第4条 / 発達障害者支援法第8条",
+    "has_image": true,
+    "url": "stories/ep166-c08.html",
+    "image": "assets/images/ep166-c08.png",
+    "char_count": 6344
+  },
+  {
+    "no": 165,
+    "story_id": "ep165-b07",
+    "topic_id": "B07",
+    "pattern": "B",
+    "title": "嵐の電話線とデジタルな盾――部活動の混乱を鎮めるワンクリックの魔法",
+    "category": "部活動・コミュニケーション自動化",
+    "keywords": "学校・保護者間連絡システム / Google フォーム出欠確認 / メール一斉配信自動化 / リアルタイム回答確認ダッシュボード",
+    "has_image": true,
+    "url": "stories/ep165-b07.html",
+    "image": "assets/images/ep165-b07.png",
+    "char_count": 6105
+  },
+  {
+    "no": 164,
+    "story_id": "ep164-a05",
+    "topic_id": "A05",
+    "pattern": "A",
+    "title": "行動の輪郭を解き明かす光――衝動性の裏側に潜む「機能」への翻訳",
+    "category": "特別支援・インクルーシブ教育",
+    "keywords": "先行条件・行動・結果（ABC分析） / 代替行動の強化（DRA） / 視覚的構造化とポジティブな行動介入",
+    "has_image": true,
+    "url": "stories/ep164-a05.html",
+    "image": "assets/images/ep164-a05.png",
+    "char_count": 6279
+  },
+  {
     "no": 163,
     "story_id": "ep163-c07",
     "topic_id": "C07",
