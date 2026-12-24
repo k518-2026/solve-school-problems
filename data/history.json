@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-23T09:40:54.631517+09:00",
+  "last_run_at": "2026-12-24T09:41:54.517406+09:00",
   "total_posted": 163,
   "posts": [
     {
@@ -788,8 +788,10 @@
       "file_path": "content/2026-10-11_pattern_b_b13_紙の迷宮から解放される調査書：主キーが紡ぐ進路指導の革新.md",
       "timestamp": "2026-10-11T03:38:19.505803+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-24T09:41:54.517406+09:00",
+      "blogger_repost_ep": 54
     },
     {
       "title": "紙の山を越えるデジタルな導き――生徒IDで繋ぐ『進路指導の絆』",
@@ -1991,6 +1993,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 54,
+  "blogger_repost_next_ep": 55,
   "wp_repost_next_ep": 51
 }
