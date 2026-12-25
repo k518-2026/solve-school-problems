@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-25T09:37:05.653601+09:00",
+  "last_run_at": "2026-12-25T09:37:15.587945+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -763,11 +763,13 @@
       "category": "校内ネットワーク・DNS/プロキシ診断",
       "file_path": "content/2026-10-10_pattern_b_b16_見えない壁を切り裂く、一筋の診断：GIGAスクールにおける『繋がらない』の正体.md",
       "timestamp": "2026-10-10T23:17:54.350168+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-20T08:22:54.872802+09:00",
-      "blogger_repost_ep": 52
+      "blogger_repost_ep": 52,
+      "wp_posted_at": "2026-12-25T09:37:15.587945+09:00",
+      "wp_repost_ep": 52
     },
     {
       "title": "笑いの影に隠れた沈黙の教室 ― 心理的安全性を再建する「間違い」の作法",
@@ -2031,5 +2033,5 @@
     }
   ],
   "blogger_repost_next_ep": 56,
-  "wp_repost_next_ep": 52
+  "wp_repost_next_ep": 53
 }
