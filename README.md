@@ -10,7 +10,7 @@
 
 - **執筆・挿絵生成（完全ローカルAI）**: プライマリ `rtx5060lp`（Ollama `shosetsu`）＆ セカンダリ `sff7020`（LM Studio `google/gemma-4-26b-a4b-qat`）の交互執筆 ＋ Mac mini M4 `kenomac-mini`（Draw Things `FLUX.2 [klein] 9B`）による挿絵生成
 - **外部生成AI API不使用・毎朝配信（Blogger 05:33 / WordPress 05:38）**: 外部の商用生成AI APIは一切使用せず、ローカルAI（Ollama `shosetsu` & Draw Things `FLUX.2 [klein] 9B`）で作成して GitHub Pages に蓄積し、毎朝 05:33 JST に Blogger、05:38 JST に WordPress へ1日1本ずつ利用規約・コンテンツポリシーを遵守して自動配信しています。
-- **収録作品数**: 全 **163** 話（うち挿絵付き **163** 話 / 最終更新: 2026-12-24 09:42 JST）
+- **収録作品数**: 全 **166** 話（うち挿絵付き **166** 話 / 最終更新: 2026-12-25 09:37 JST）
 
 ---
 
@@ -18,6 +18,9 @@
 
 | No. | パターン | ID | タイトル | Webページで読む | 原稿 (Markdown) | 挿絵 | カテゴリ・テーマ | 文字数 |
 |:---:|:---:|:---:|:---|:---:|:---:|:---:|:---|---:|
+| 166 | ⚖️ C: 学校法制・法務 | `C08` | **[均等なる学びの地平――実質的平等と合理的配慮の法理](https://k518-2026.github.io/solve-school-problems/stories/ep166-c08.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep166-c08.html) | [📄原稿](<content/2026-12-24_pattern_c_c08_均等なる学びの地平_実質的平等と合理的配慮の法理.md>) | [🎨挿絵](<content/2026-12-24_pattern_c_c08_均等なる学びの地平_実質的平等と合理的配慮の法理.png>) | 学校法制・合理的配慮・障害者差別解消法 | 6,344字 |
+| 165 | 💻 B: 校務DX・ICT | `B07` | **[嵐の電話線とデジタルな盾――部活動の混乱を鎮めるワンクリックの魔法](https://k518-2026.github.io/solve-school-problems/stories/ep165-b07.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep165-b07.html) | [📄原稿](<content/2026-12-24_pattern_b_b07_嵐の電話線とデジタルな盾_部活動の混乱を鎮めるワンクリックの魔法.md>) | [🎨挿絵](<content/2026-12-24_pattern_b_b07_嵐の電話線とデジタルな盾_部活動の混乱を鎮めるワンクリックの魔法.png>) | 部活動・コミュニケーション自動化 | 6,105字 |
+| 164 | 📘 A: 教育学・心理学 | `A05` | **[行動の輪郭を解き明かす光――衝動性の裏側に潜む「機能」への翻訳](https://k518-2026.github.io/solve-school-problems/stories/ep164-a05.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep164-a05.html) | [📄原稿](<content/2026-12-24_pattern_a_a05_行動の輪郭を解き明かす光_衝動性の裏側に潜む「機能」への翻訳.md>) | [🎨挿絵](<content/2026-12-24_pattern_a_a05_行動の輪郭を解き明かす光_衝動性の裏側に潜む「機能」への翻訳.png>) | 特別支援・インクルーシブ教育 | 6,279字 |
 | 163 | ⚖️ C: 学校法制・法務 | `C07` | **[情報の奔流と法の静謐――デジタル教材の境界に立つ校長の矜持](https://k518-2026.github.io/solve-school-problems/stories/ep163-c07.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep163-c07.html) | [📄原稿](<content/2026-12-06_pattern_c_c07_情報の奔流と法の静謐_デジタル教材の境界に立つ校長の矜持.md>) | [🎨挿絵](<content/2026-12-06_pattern_c_c07_情報の奔流と法の静謐_デジタル教材の境界に立つ校長の矜持.png>) | 学校法制・著作権法・教材利用 | 7,002字 |
 | 162 | 💻 B: 校務DX・ICT | `B06` | **[震える指先の羅針盤――クラウドの鼓動が紡ぐ「瞬間の共有](https://k518-2026.github.io/solve-school-problems/stories/ep162-b06.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep162-b06.html) | [📄原稿](<content/2026-12-06_pattern_b_b06_震える指先の羅針盤_クラウドの鼓動が紡ぐ「瞬間の共有.md>) | [🎨挿絵](<content/2026-12-06_pattern_b_b06_震える指先の羅針盤_クラウドの鼓動が紡ぐ「瞬間の共有.png>) | イベント運営・クラウド連携 | 6,398字 |
 | 161 | 📘 A: 教育学・心理学 | `A04` | **[情報の波紋と静かなる澱み――認知の容量を研ぎ澄ます「引き算」の設計](https://k518-2026.github.io/solve-school-problems/stories/ep161-a04.html)** | [🌐Web版](https://k518-2026.github.io/solve-school-problems/stories/ep161-a04.html) | [📄原稿](<content/2026-12-06_pattern_a_a04_情報の波紋と静かなる澱み_認知の容量を研ぎ澄ます「引き算」の設計.md>) | [🎨挿絵](<content/2026-12-06_pattern_a_a04_情報の波紋と静かなる澱み_認知の容量を研ぎ澄ます「引き算」の設計.png>) | 授業設計・認知心理学 | 6,304字 |
