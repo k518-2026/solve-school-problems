@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-25T09:37:15.587945+09:00",
+  "last_run_at": "2026-12-26T09:28:21.406605+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -778,11 +778,13 @@
       "category": "学級経営・心理的安全性",
       "file_path": "content/2026-10-11_pattern_a_a13_笑いの影に隠れた沈黙の教室_心理的安全性を再建する「間違い」の作法.md",
       "timestamp": "2026-10-11T00:31:27.174822+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-23T09:40:54.631517+09:00",
-      "blogger_repost_ep": 53
+      "blogger_repost_ep": 53,
+      "wp_posted_at": "2026-12-26T09:28:21.406605+09:00",
+      "wp_repost_ep": 53
     },
     {
       "title": "紙の迷宮から解放される調査書：主キーが紡ぐ進路指導の革新",
@@ -2033,5 +2035,5 @@
     }
   ],
   "blogger_repost_next_ep": 56,
-  "wp_repost_next_ep": 53
+  "wp_repost_next_ep": 54
 }
