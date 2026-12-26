@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-26T09:28:36.270766+09:00",
+  "last_run_at": "2026-12-27T08:56:32.312626+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -833,8 +833,10 @@
       "file_path": "content/2026-10-11_pattern_a_a17_空白のキャンバスに、偶然という名の筆跡を.md",
       "timestamp": "2026-10-11T20:13:55.874554+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-27T08:56:32.312626+09:00",
+      "blogger_repost_ep": 57
     },
     {
       "title": "憲法の重みと教室の温度――義務教育の無償原則を巡る静かなる闘争",
@@ -2036,6 +2038,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 57,
+  "blogger_repost_next_ep": 58,
   "wp_repost_next_ep": 54
 }
