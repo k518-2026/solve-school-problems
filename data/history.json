@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-26T09:28:21.406605+09:00",
+  "last_run_at": "2026-12-26T09:28:36.270766+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -820,8 +820,10 @@
       "file_path": "content/2026-10-11_pattern_c_c16_学びの正統性を守るために_免許外教科担任の狭間に立つ決断.md",
       "timestamp": "2026-10-11T07:26:00.936064+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-26T09:28:36.270766+09:00",
+      "blogger_repost_ep": 56
     },
     {
       "title": "空白のキャンバスに、偶然という名の筆跡を",
@@ -2034,6 +2036,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 56,
+  "blogger_repost_next_ep": 57,
   "wp_repost_next_ep": 54
 }
