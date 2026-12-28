@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-28T09:10:20.898193+09:00",
+  "last_run_at": "2026-12-28T09:10:32.212409+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -808,11 +808,13 @@
       "category": "進路指導・調査書データ統合",
       "file_path": "content/2026-10-11_pattern_b_b13_紙の山を越えるデジタルな導き_生徒IDで繋ぐ『進路指導の絆.md",
       "timestamp": "2026-10-11T07:26:00.935775+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-25T09:37:05.653601+09:00",
-      "blogger_repost_ep": 55
+      "blogger_repost_ep": 55,
+      "wp_posted_at": "2026-12-28T09:10:32.212409+09:00",
+      "wp_repost_ep": 55
     },
     {
       "title": "学びの正統性を守るために ―免許外教科担任の狭間に立つ決断―",
@@ -2043,5 +2045,5 @@
     }
   ],
   "blogger_repost_next_ep": 59,
-  "wp_repost_next_ep": 55
+  "wp_repost_next_ep": 56
 }
