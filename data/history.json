@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-27T08:57:06.961675+09:00",
+  "last_run_at": "2026-12-28T09:10:20.898193+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -848,8 +848,10 @@
       "file_path": "content/2026-10-12_pattern_c_c13_憲法の重みと教室の温度_義務教育の無償原則を巡る静かなる闘争.md",
       "timestamp": "2026-10-12T07:08:22.995752+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-28T09:10:20.898193+09:00",
+      "blogger_repost_ep": 58
     },
     {
       "title": "鏡の中の『正解』を脱ぎ捨てる時",
@@ -2040,6 +2042,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 58,
+  "blogger_repost_next_ep": 59,
   "wp_repost_next_ep": 55
 }
