@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-28T09:10:32.212409+09:00",
+  "last_run_at": "2026-12-29T12:10:30.016805+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -863,8 +863,10 @@
       "file_path": "content/2026-10-12_pattern_a_a14_鏡の中の『正解』を脱ぎ捨てる時.md",
       "timestamp": "2026-10-12T20:28:35.060149+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-29T12:10:30.016805+09:00",
+      "blogger_repost_ep": 59
     },
     {
       "title": "紙の束から解放される図書室：QRコードとGASが紡ぐ「届ける」ための革新",
@@ -2044,6 +2046,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 59,
+  "blogger_repost_next_ep": 60,
   "wp_repost_next_ep": 56
 }
