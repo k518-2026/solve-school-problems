@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-29T12:10:30.016805+09:00",
+  "last_run_at": "2026-12-30T10:30:22.248373+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -876,8 +876,10 @@
       "file_path": "content/2026-10-12_pattern_b_b17_紙の束から解放される図書室：QRコードとGASが紡ぐ「届ける」ための革新.md",
       "timestamp": "2026-10-12T20:31:58.993767+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-30T10:30:22.248373+09:00",
+      "blogger_repost_ep": 60
     },
     {
       "title": "聖域の境界線――災害下における児童の安全と公共空間の法理",
@@ -2046,6 +2048,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 60,
+  "blogger_repost_next_ep": 61,
   "wp_repost_next_ep": 56
 }
