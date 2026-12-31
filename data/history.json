@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-31T10:16:12.196948+09:00",
+  "last_run_at": "2026-12-31T10:16:22.630429+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -891,8 +891,10 @@
       "file_path": "content/2026-10-12_pattern_c_c17_聖域の境界線_災害下における児童の安全と公共空間の法理.md",
       "timestamp": "2026-10-12T20:38:57.583136+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2026-12-31T10:16:22.630429+09:00",
+      "blogger_repost_ep": 61
     },
     {
       "title": "揺らぐ砂上の真理――概念の地殻変動を促すための対話",
@@ -2050,6 +2052,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 61,
+  "blogger_repost_next_ep": 62,
   "wp_repost_next_ep": 57
 }
