@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2026-12-30T10:30:22.248373+09:00",
+  "last_run_at": "2026-12-31T10:16:12.196948+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -823,11 +823,13 @@
       "category": "学校法制・免許法・無免許授業の防止",
       "file_path": "content/2026-10-11_pattern_c_c16_学びの正統性を守るために_免許外教科担任の狭間に立つ決断.md",
       "timestamp": "2026-10-11T07:26:00.936064+09:00",
-      "sent_to_wp": false,
+      "sent_to_wp": true,
       "sent_to_blogger": true,
       "status": "publish",
       "blogger_posted_at": "2026-12-26T09:28:36.270766+09:00",
-      "blogger_repost_ep": 56
+      "blogger_repost_ep": 56,
+      "wp_posted_at": "2026-12-31T10:16:12.196948+09:00",
+      "wp_repost_ep": 56
     },
     {
       "title": "空白のキャンバスに、偶然という名の筆跡を",
@@ -2049,5 +2051,5 @@
     }
   ],
   "blogger_repost_next_ep": 61,
-  "wp_repost_next_ep": 56
+  "wp_repost_next_ep": 57
 }
