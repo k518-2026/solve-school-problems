@@ -1,6 +1,6 @@
 {
   "last_pattern": "C",
-  "last_run_at": "2027-01-01T10:34:49.020361+09:00",
+  "last_run_at": "2027-01-02T10:29:57.141687+09:00",
   "total_posted": 166,
   "posts": [
     {
@@ -906,8 +906,10 @@
       "file_path": "content/2026-10-12_pattern_a_a18_揺らぐ砂上の真理_概念の地殻変動を促すための対話.md",
       "timestamp": "2026-10-12T20:46:05.809846+09:00",
       "sent_to_wp": false,
-      "sent_to_blogger": false,
-      "status": "github_pages"
+      "sent_to_blogger": true,
+      "status": "publish",
+      "blogger_posted_at": "2027-01-02T10:29:57.141687+09:00",
+      "blogger_repost_ep": 62
     },
     {
       "title": "法の境界線と教育の責務――デジタル空間に潜む影への決断",
@@ -2054,6 +2056,6 @@
       "status": "github_pages"
     }
   ],
-  "blogger_repost_next_ep": 62,
+  "blogger_repost_next_ep": 63,
   "wp_repost_next_ep": 58
 }
